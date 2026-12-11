@@ -135,7 +135,9 @@ language = "en"
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This patterns also effect to html_static_path and html_extra_path
-exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
+# Chinese translations (*-cn.rst) duplicate the English labels, so they are
+# kept out of the Sphinx build and read directly from the repository.
+exclude_patterns = ["_build", "Thumbs.db", ".DS_Store", "*-cn.rst"]
 
 # The name of the Pygments (syntax highlighting) style to use.
 pygments_style = "sphinx"
