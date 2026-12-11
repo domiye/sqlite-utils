@@ -1,0 +1,5 @@
+{"book_id": 1, "reader": "张三", "borrowed_at": "2026-11-02", "returned_at": "2026-11-20"}
+{"book_id": 4, "reader": "李四", "borrowed_at": "2026-11-05", "returned_at": null}
+{"book_id": 1, "reader": "王五", "borrowed_at": "2026-11-21", "returned_at": "2026-12-01"}
+{"book_id": 9, "reader": "张三", "borrowed_at": "2026-11-25", "returned_at": null}
+{"book_id": 7, "reader": "赵六", "borrowed_at": "2026-12-03", "returned_at": null}
