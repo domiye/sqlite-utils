@@ -1,6 +1,6 @@
-=======================
- sqlite-utils |version|
-=======================
+==============
+ sqlite-utils
+==============
 
 |PyPI| |Changelog| |CI| |License| |discord|
 

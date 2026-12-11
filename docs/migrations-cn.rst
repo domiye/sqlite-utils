@@ -266,7 +266,7 @@
 把命令记录为迁移
 ----------------
 
-修改数据库结构的命令可以不直接执行，而是写出一个迁移。为 ``create-table``、``add-column``、``transform``、``create-index`` 或 ``drop-table`` 加上 ``--record``（或 ``-R``）：
+修改数据库结构的命令可以不直接执行，而是写出一个迁移。为 ``create-table``、``add-column``、``transform``、``create-index`` 或 ``drop-table`` 加上 ``--record`` （或 ``-R``）：
 
 .. code-block:: bash
 

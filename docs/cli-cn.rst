@@ -560,7 +560,7 @@ CSV 或 TSV 数据中的列类型会被自动检测，详见 :ref:`cli_insert_cs
 
 默认情况下，``sqlite-utils memory`` 会尝试自动检测输入数据的格式（JSON、TSV 或 CSV）。
 
-你也可以在文件名后加上 ``:csv``、``:tsv``、``:json`` 或 ``:nl``（换行分隔的 JSON）后缀来显式指定格式。例如：
+你也可以在文件名后加上 ``:csv``、``:tsv``、``:json`` 或 ``:nl`` （换行分隔的 JSON）后缀来显式指定格式。例如：
 
 .. code-block:: bash
 
@@ -759,7 +759,7 @@ CSV 或 TSV 数据中的列类型会被自动检测，详见 :ref:`cli_insert_cs
     cats
     chickens
 
-如果只想查看 FTS4 表，可以使用 ``--fts4``（FTS5 表则使用 ``--fts5``）：
+如果只想查看 FTS4 表，可以使用 ``--fts4`` （FTS5 表则使用 ``--fts5``）：
 
 .. code-block:: bash
 
